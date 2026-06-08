@@ -48,17 +48,50 @@ header {
 }
 
 .logo {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--secondary);
-    text-decoration: none;
     display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    flex-direction: column;
+    text-decoration: none;
+    font-family: "San Francisco", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-.logo span {
+.logo-main {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--secondary);
+    /* Color oscuro para el símbolo </> */
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    line-height: 1.1;
+}
+
+.logo-main span {
     color: var(--primary);
+    /* Color azul vibrante para Codesoft */
+}
+
+.logo-tagline {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-light);
+    /* Color gris sutil */
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+}
+
+/* Estilos del botón de tema (ubicado en el navbar normal) */
+.theme-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    padding: 0;
+    margin-left: 0.5rem; /* Pequeño espacio de separación con el botón Contacto */
+}
+
+.theme-btn:hover {
+    transform: scale(1.1);
 }
 
 .nav-menu {
@@ -414,4 +447,62 @@ footer {
     .about-features {
         justify-content: center;
     }
+}
+
+body.dark-mode {
+    /* Sobrescribimos las variables de color */
+    --bg-light: #0f172a;
+    --white: #1e293b;
+    --text-dark: #f1f5f9;
+    --text-light: #94a3b8;
+    --secondary: #f8fafc;
+    --primary: #3b82f6;
+    --primary-dark: #60a5fa;
+}
+
+/* Ajustes específicos para componentes en modo oscuro */
+body.dark-mode header {
+    background-color: rgba(30, 41, 59, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .hero {
+    background: radial-gradient(circle at 90% 10%, #0f172a 0%, #1e293b 60%);
+}
+
+body.dark-mode .service-icon {
+    background-color: #0f172a;
+}
+
+/* --- SOLUCIÓN PARA LA SECCIÓN DE CONTACTO --- */
+body.dark-mode .contact {
+    background-color: #0b111e; /* Forzamos un fondo muy oscuro */
+    color: var(--text-dark);
+}
+
+body.dark-mode .contact h2 {
+    color: var(--secondary); /* Blanco puro en modo noche */
+}
+
+body.dark-mode .contact p {
+    color: var(--text-light);
+}
+
+body.dark-mode .contact-form {
+    background-color: rgba(15, 23, 42, 0.8); /* Ajusta el fondo de la caja del formulario */
+}
+/* ------------------------------------------- */
+
+body.dark-mode .form-control {
+    background-color: rgba(15, 23, 42, 0.9);
+    color: var(--text-dark);
+    border: 1px solid #334155;
+}
+
+body.dark-mode .form-control:focus {
+    border-color: var(--primary);
+}
+
+body.dark-mode footer {
+    background-color: #080c14; /* Un tono aún más oscuro para cerrar la página */
 }

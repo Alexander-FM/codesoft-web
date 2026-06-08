@@ -13,10 +13,12 @@
 </head>
 
 <body>
-
     <header>
         <div class="nav-container">
-            <a href="#" class="logo">&lt;<span>Code</span>soft/&gt;</a>
+            <a href="#" class="logo">
+                <div class="logo-main">&lt;/&gt; <span>Codesoft</span></div>
+                <div class="logo-tagline">Built Together</div>
+            </a>
             <div class="menu-toggle" id="mobile-menu">
                 <span></span>
                 <span></span>
@@ -27,6 +29,11 @@
                 <li class="nav-item"><a href="#servicios">Servicios</a></li>
                 <li class="nav-item"><a href="#nosotros">Nosotros</a></li>
                 <li class="nav-item"><a href="#contacto" class="cta-btn">Contacto</a></li>
+                <li class="nav-item" style="display: flex; align-items: center;">
+                    <button id="theme-toggle" class="theme-btn" aria-label="Alternar modo oscuro">
+                        🌙
+                    </button>
+                </li>
             </ul>
         </div>
     </header>

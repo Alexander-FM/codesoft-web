@@ -14,6 +14,29 @@ $(document).ready(function () {
         $('#mobile-menu find span').removeClass('active');
     });
 
+    // --- LÓGICA DEL MODO OSCURO ---
+    const themeBtn = $('#theme-toggle');
+    
+    // Revisar si el usuario ya tenía guardado el modo oscuro al cargar la página
+    if (localStorage.getItem('theme') === 'dark') {
+        $('body').addClass('dark-mode');
+        themeBtn.text('☀️');
+    }
+
+    // Alternar el tema al hacer clic en el botón
+    themeBtn.on('click', function() {
+        $('body').toggleClass('dark-mode');
+        
+        // Comprobar si la clase dark-mode está activa
+        if ($('body').hasClass('dark-mode')) {
+            $(this).text('☀️'); // Cambiar a ícono de sol
+            localStorage.setItem('theme', 'dark'); // Guardar preferencia
+        } else {
+            $(this).text('🌙'); // Cambiar a ícono de luna
+            localStorage.setItem('theme', 'light'); // Guardar preferencia
+        }
+    });
+
     // 3. Manejo del envío del formulario de contacto mediante AJAX con Formspree
     $('#project-form').on('submit', function (event) {
         event.preventDefault(); // Previene la recarga de la página
