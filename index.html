@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codesoft | Soluciones Tecnológicas y Desarrollo de Software</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">&lt;<span>Code</span>soft/&gt;</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a href="#servicios">Servicios</a></li>
+                <li class="nav-item"><a href="#nosotros">Nosotros</a></li>
+                <li class="nav-item"><a href="#contacto" class="cta-btn">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-container">
+            <h1>Construyendo el futuro digital de tu empresa con <span>Software Moderno</span></h1>
+            <p>En Codesoft diseñamos, desarrollamos e implementamos arquitecturas robustas y soluciones a medida que
+                impulsan la escalabilidad, eficiencia y transformación de tu negocio.</p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn btn-primary">Iniciar Proyecto</a>
+                <a href="#servicios" class="btn btn-secondary">Ver Servicios</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="servicios">
+        <div class="section-title">
+            <h2>Nuestros Servicios</h2>
+            <p>Especialidades técnicas diseñadas para crear productos digitales de alto rendimiento.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">&lt;/&gt;</div>
+                <h3>Desarrollo a Medida</h3>
+                <p>Creamos aplicaciones web y plataformas escalables utilizando tecnologías modernas, asegurando un
+                    rendimiento óptimo y un código limpio preparado para el futuro.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Arquitectura y Backend</h3>
+                <p>Diseño e implementación de sistemas backend de alta disponibilidad, APIs empresariales y
+                    microservicios robustos que garantizan la integridad y seguridad de tus datos.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">☁️</div>
+                <h3>Soluciones Cloud y DevOps</h3>
+                <p>Optimización e infraestructura en la nube. Automatizamos flujos de despliegue continuo mediante
+                    contenedores para asegurar que tu software esté siempre en línea.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="nosotros">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Pasión por la excelencia técnica</h2>
+                <p>En Codesoft combinamos la ingeniería de software rigurosa con metodologías ágiles para transformar
+                    ideas complejas en realidades técnicas eficientes. Nos enfocamos en entregar software que no solo
+                    solucione problemas actuales, sino que esté listo para crecer.</p>
+                <p>Creemos en la transparencia, la calidad del código y la arquitectura bien planificada como pilares
+                    fundamentales para el éxito de cualquier producto digital.</p>
+                <div class="about-features">
+                    <div class="feature-item"><span>✓</span> Código Escalable</div>
+                    <div class="feature-item"><span>✓</span> Diseño Seguro</div>
+                    <div class="feature-item"><span>✓</span> Enfoque Cloud-Native</div>
+                    <div class="feature-item"><span>✓</span> Soporte Continuo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contacto">
+        <div class="contact-container">
+            <h2>Hablemos de tu próximo proyecto</h2>
+            <p>¿Tienes una idea en mente o necesitas optimizar tus sistemas actuales? Cuéntanos tu reto tecnológico y
+                busquemos la mejor solución juntos.</p>
+            <form class="contact-form" id="project-form" action="https://formspree.io/f/meewkjpy" method="POST">
+                <div class="form-group">
+                    <label for="name">Nombre / Empresa</label>
+                    <input type="text" id="name" name="name" class="form-control"
+                        placeholder="Tu nombre o el de tu negocio" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="correo@ejemplo.com"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Cuéntanos sobre tu proyecto</label>
+                    <textarea id="message" name="message" class="form-control"
+                        placeholder="¿Qué solución o software necesitas desarrollar?" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Codesoft. Todos los derechos reservados. Diseñado para alta eficiencia.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
